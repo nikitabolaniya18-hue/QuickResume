@@ -1,0 +1,283 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>QuickResume - Create Resume</title>
+</head>
+
+<body style="font-family:Arial; background-color:#f2f5fa; color:#26364a;">
+
+    <h1 align="center" style="color:#17365d; font-size:38px; font-weight:bold;">
+        QuickResume
+    </h1>
+
+    <h2 align="center" style="color:#526b89; font-size:22px;">
+        Create Your Professional Resume
+    </h2>
+
+    <hr style="border:2px solid #17365d;">
+
+    <form id="resumeForm" style="background-color:white; width:85%; margin:auto; padding:25px; border:1px solid #d5deea;">
+
+        <h2 style="color:#17365d; background-color:#eaf1f8; padding:12px;">
+            Personal Details
+        </h2>
+
+        <table cellpadding="12" style="font-size:15px;">
+
+            <tr>
+                <td><b>Full Name:</b></td>
+                <td>
+                    <input type="text" name="fullname"
+                    placeholder="Enter Your Full Name" required>
+                </td>
+            </tr>
+
+            <tr>
+                <td><b>Email:</b></td>
+                <td>
+                    <input type="email" name="email"
+                    placeholder="Enter Your Email" required>
+                </td>
+            </tr>
+
+            <tr>
+                <td><b>Mobile Number:</b></td>
+                <td>
+                    <input type="tel" name="mobile"
+                    placeholder="Enter Mobile Number">
+                </td>
+            </tr>
+
+            <tr>
+                <td><b>Address:</b></td>
+                <td>
+                    <textarea name="address" rows="3" cols="30"
+                    placeholder="Enter Your Address"></textarea>
+                </td>
+            </tr>
+
+            <tr>
+                <td><b>Date of Birth:</b></td>
+                <td>
+                    <input type="date" name="dob">
+                </td>
+            </tr>
+
+            <tr>
+                <td><b>Gender:</b></td>
+                <td>
+                    <input type="radio" name="gender" value="Male"> Male
+                    <input type="radio" name="gender" value="Female"> Female
+                    <input type="radio" name="gender" value="Other"> Other
+                </td>
+            </tr>
+
+            <tr>
+                <td><b>Career Objective:</b></td>
+                <td>
+                    <textarea name="objective" rows="5" cols="35"
+                    placeholder="Write Your Career Objective"></textarea>
+                </td>
+            </tr>
+
+        </table>
+
+        <hr>
+
+        <h2 style="color:#17365d; background-color:#eaf1f8; padding:12px;">
+            Education Details
+        </h2>
+
+        <table cellpadding="12">
+
+            <tr>
+                <td><b>Qualification:</b></td>
+                <td>
+                    <select name="qualification">
+                        <option value="">Select Qualification</option>
+                        <option>10th</option>
+                        <option>12th</option>
+                        <option>Diploma</option>
+                        <option>BCA</option>
+                        <option>BBA</option>
+                        <option>B.Com</option>
+                        <option>MCA</option>
+                        <option>Other</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td><b>School / College Name:</b></td>
+                <td>
+                    <input type="text" name="college"
+                    placeholder="Enter College Name">
+                </td>
+            </tr>
+
+            <tr>
+                <td><b>University / Board:</b></td>
+                <td>
+                    <input type="text" name="university"
+                    placeholder="Enter University Name">
+                </td>
+            </tr>
+
+            <tr>
+                <td><b>Passing Year:</b></td>
+                <td>
+                    <input type="text" name="year"
+                    placeholder="Enter Passing Year">
+                </td>
+            </tr>
+
+            <tr>
+                <td><b>Percentage / CGPA:</b></td>
+                <td>
+                    <input type="text" name="percentage"
+                    placeholder="Enter Percentage or CGPA">
+                </td>
+            </tr>
+
+        </table>
+
+        <hr>
+
+        <h2 style="color:#17365d; background-color:#eaf1f8; padding:12px;">
+            Skills Details
+        </h2>
+
+        <table cellpadding="12">
+
+            <tr>
+                <td><b>Technical Skills:</b></td>
+                <td>
+                    <input type="text" name="technical"
+                    placeholder="HTML, CSS, JavaScript">
+                </td>
+            </tr>
+
+            <tr>
+                <td><b>Programming Languages:</b></td>
+                <td>
+                    <input type="text" name="programming"
+                    placeholder="PHP, Java, Python">
+                </td>
+            </tr>
+
+            <tr>
+                <td><b>Database Skills:</b></td>
+                <td>
+                    <input type="text" name="database"
+                    placeholder="MySQL, SQL">
+                </td>
+            </tr>
+
+            <tr>
+                <td><b>Soft Skills:</b></td>
+                <td>
+                    <input type="text" name="softskills"
+                    placeholder="Communication, Teamwork">
+                </td>
+            </tr>
+
+            <tr>
+                <td><b>Languages Known:</b></td>
+                <td>
+                    <input type="checkbox" name="language" value="Gujarati"> Gujarati
+                    <input type="checkbox" name="language" value="Hindi"> Hindi
+                    <input type="checkbox" name="language" value="English"> English
+                </td>
+            </tr>
+
+        </table>
+
+        <hr>
+
+        <h2 style="color:#17365d; background-color:#eaf1f8; padding:12px;">
+            Projects Details
+        </h2>
+
+        <table cellpadding="12">
+
+            <tr>
+                <td><b>Project Name:</b></td>
+                <td>
+                    <input type="text" name="projectname"
+                    placeholder="Enter Project Name">
+                </td>
+            </tr>
+
+            <tr>
+                <td><b>Project Technology:</b></td>
+                <td>
+                    <input type="text" name="projecttechnology"
+                    placeholder="HTML, CSS, PHP, MySQL">
+                </td>
+            </tr>
+
+            <tr>
+                <td><b>Project Description:</b></td>
+                <td>
+                    <textarea name="projectdescription" rows="5" cols="35"
+                    placeholder="Describe Your Project"></textarea>
+                </td>
+            </tr>
+
+        </table>
+
+        <hr>
+
+        <h2 style="color:#17365d; background-color:#eaf1f8; padding:12px;">
+            Certificates Details
+        </h2>
+
+        <table cellpadding="12">
+
+            <tr>
+                <td><b>Certificate Name:</b></td>
+                <td>
+                    <input type="text" name="certificate"
+                    placeholder="Enter Certificate Name">
+                </td>
+            </tr>
+
+            <tr>
+                <td><b>Organization Name:</b></td>
+                <td>
+                    <input type="text" name="organization"
+                    placeholder="Enter Organization Name">
+                </td>
+            </tr>
+
+            <tr>
+                <td><b>Completion Year:</b></td>
+                <td>
+                    <input type="text" name="completionyear"
+                    placeholder="Enter Year">
+                </td>
+            </tr>
+
+        </table>
+
+        <hr>
+
+        <center>
+
+            <h2 style="color:#17365d;">
+                Complete Your Resume
+            </h2>
+
+            <input type="submit" value="Create My Resume"
+            style="background-color:#17365d; color:white; padding:12px 25px; font-size:16px; font-weight:bold; border:0; cursor:pointer;">
+
+            <input type="reset" value="Clear Form"
+            style="background-color:#dce5ef; color:#17365d; padding:12px 25px; font-size:16px; font-weight:bold; border:0; cursor:pointer;">
+
+        </center>
+
+    </form>
+
+</body>
+</html>
